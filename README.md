@@ -6,7 +6,7 @@ CareerPilot AI helps a learner move from career confusion to a structured develo
 
 ## Demo video
 
-**Screen recording (Google Drive):** `ADD_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE`
+**Screen recording (Google Drive):** https://drive.google.com/file/d/1UVittbJZH2ybammcxKEolYBnKPPmXINV/view?usp=drivesdk
 
 Before submission:
 1. Record a screen demonstration of the working project.
